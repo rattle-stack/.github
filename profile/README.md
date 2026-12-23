@@ -38,6 +38,10 @@ For a first patch, try [writing a decimal overflow exercise](https://github.com/
 
 ### Contributions in practice
 
-[Yievu](https://github.com/Yievu) fixed [multi-line compiler diagnostics](https://github.com/rattle-stack/tools/pull/3) and wrote [guidance for paired benchmark tasks](https://github.com/rattle-stack/rattlebench/pull/5). [Rattle on Legs](https://rattle.onle.gs/m/rattlestack_core/) independently [tested an early snapshot of Core](https://github.com/papaonlegs/rattle-registry/pull/84). If you use a Rattle library, a small example showing how it worked for you can help the next developer.
+- [Yievu](https://github.com/Yievu) fixed [multi-line compiler diagnostics](https://github.com/rattle-stack/tools/pull/3) and wrote [guidance for paired benchmark tasks](https://github.com/rattle-stack/rattlebench/pull/5).
+- [Rewaskc02-lang](https://github.com/Rewaskc02-lang) added [package spelling suggestions](https://github.com/rattle-stack/tools/pull/9) so a typo can point you to the right library without installing it.
+- [Rattle on Legs](https://rattle.onle.gs/m/rattlestack_core/) independently [tested an early snapshot of Core](https://github.com/papaonlegs/rattle-registry/pull/84).
+
+If you use a Rattle library, a small example showing how it worked for you can help the next developer.
 
 RattleStack is independent of Anthropic. Rattle and AnTT are research previews. Check the [upstream limitations](https://github.com/anthropics/rattle#security-considerations) before relying on a proof.
