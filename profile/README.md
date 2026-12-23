@@ -1,0 +1,35 @@
+<a href="https://rattle-stack.github.io/registry/"><img width="100%" src="https://raw.githubusercontent.com/rattle-stack/.github/main/profile/banner.png" alt="RattleStack · Packages, tools and benchmarks for Rattle"></a>
+
+[**Browse packages**](https://rattle-stack.github.io/registry/) · [Publish a library](https://github.com/rattle-stack/registry/blob/main/CONTRIBUTING.md) · [Kaggle leaderboard](https://www.kaggle.com/benchmarks/devpratapsingh05/rattlebench-upgrade-review) · [Get involved](https://github.com/rattle-stack/.github/blob/main/SUPPORT.md)
+
+RattleStack is an independent open-source community building libraries and developer tools for [Rattle](https://github.com/anthropics/rattle). We want a developer to be able to find a library, understand what it promises, and check it in their own project.
+
+### Start with a packet reader
+
+Use a Python 3.11+ virtual environment. You can try the commands on a Mac, Windows or Linux without installing the compiler.
+
+```sh
+python3 -m pip install "rattle-init==0.4.0"
+rattle-stack new packets --with core-binary@0.2.0
+cd packets
+rattle-stack why bytes
+rattle-stack check --dry-run
+```
+
+Open `src/lib.rt`. If fewer than two bytes arrive, the reader leaves the cursor in place so the next read can retry. The preview prints the build command. Run the [full verification](https://github.com/rattle-stack/tools/blob/main/init/CHECK.md) on a trusted Linux host with the Rattle toolchain.
+
+### Find your way around
+
+| Project | Try it |
+| --- | --- |
+| [Registry](https://github.com/rattle-stack/registry) | [Search for a package](https://rattle-stack.github.io/registry/) or [list one you wrote](https://github.com/rattle-stack/registry/issues/new?template=package.yml). Authors host their own releases. |
+| [Core](https://github.com/rattle-stack/core) | [Decode a message](https://github.com/rattle-stack/core/tree/main/binary), [parse digits](https://github.com/rattle-stack/core/tree/main/ascii), or [normalize a vector](https://github.com/rattle-stack/core/tree/main/linear). |
+| [Tools](https://github.com/rattle-stack/tools) | [Combine packages](https://github.com/rattle-stack/tools/blob/main/init/REGISTRY.md), [explain a proof error](https://github.com/rattle-stack/tools/tree/main/goals), or [set up VS Code](https://github.com/rattle-stack/tools/tree/main/vscode). |
+| [Contract Diff](https://github.com/rattle-stack/contract-diff) | [Review changed guarantees on a pull request](https://github.com/marketplace/actions/rattlestack-contract-diff). |
+| [RattleBench](https://github.com/rattle-stack/rattlebench) | [Download the practice kit](https://github.com/rattle-stack/rattlebench/releases/tag/practice-v0.1.0), [test your own agent](https://github.com/rattle-stack/rattlebench#give-an-agent-a-clean-assignment) or [check for missing runs](https://github.com/rattle-stack/rattlebench/blob/main/docs/results.md). |
+
+### Build with us
+
+A small example that surprises you is a great contribution. Tell us what you expected, the version you used and what actually happened. You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
+
+RattleStack is independent of Anthropic. Rattle and AnTT are research previews. Check the [upstream limitations](https://github.com/anthropics/rattle#security-considerations) before relying on a proof.
