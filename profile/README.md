@@ -8,6 +8,8 @@ RattleStack is an independent open-source community building libraries and devel
 
 Use a Python 3.11+ virtual environment. You can try the commands on a Mac, Windows or Linux without installing the compiler.
 
+Prefer a ready-made project? [Download the offline starter kit](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.4.0/RattleStack-Starter-0.4.0.zip) · [Check its SHA-256](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.4.0/RattleStack-Starter-0.4.0.zip.sha256)
+
 ```sh
 python3 -m pip install "rattle-init==0.4.0"
 rattle-stack new packets --with core-binary@0.2.0
@@ -30,6 +32,8 @@ Open `src/lib.rt`. If fewer than two bytes arrive, the reader leaves the cursor 
 
 ### Build with us
 
-A small example that surprises you is a great contribution. Tell us what you expected, the version you used and what actually happened. You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
+Show us your project in [GitHub Discussions](https://github.com/rattle-stack/registry/discussions). A small example that surprises you is a great contribution. Tell us what you expected, the version you used and what actually happened.
+
+For a first patch, try [suggesting a misspelled package name](https://github.com/rattle-stack/tools/issues/8) or [writing a decimal overflow exercise](https://github.com/rattle-stack/rattlebench/issues/6). You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
 
 RattleStack is independent of Anthropic. Rattle and AnTT are research previews. Check the [upstream limitations](https://github.com/anthropics/rattle#security-considerations) before relying on a proof.
