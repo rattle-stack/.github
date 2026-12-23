@@ -34,6 +34,10 @@ Open `src/lib.rt`. If fewer than two bytes arrive, the reader leaves the cursor 
 
 Show us your project in [GitHub Discussions](https://github.com/rattle-stack/registry/discussions). A small example that surprises you is a great contribution. Tell us what you expected, the version you used and what actually happened.
 
-For a first patch, try [suggesting a misspelled package name](https://github.com/rattle-stack/tools/issues/8) or [writing a decimal overflow exercise](https://github.com/rattle-stack/rattlebench/issues/6). You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
+For a first patch, try [writing a decimal overflow exercise](https://github.com/rattle-stack/rattlebench/issues/6). You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
+
+### Contributions in practice
+
+[Yievu](https://github.com/Yievu) fixed [multi-line compiler diagnostics](https://github.com/rattle-stack/tools/pull/3) and wrote [guidance for paired benchmark tasks](https://github.com/rattle-stack/rattlebench/pull/5). [Rattle on Legs](https://rattle.onle.gs/m/rattlestack_core/) independently [tested an early snapshot of Core](https://github.com/papaonlegs/rattle-registry/pull/84). If you use a Rattle library, a small example showing how it worked for you can help the next developer.
 
 RattleStack is independent of Anthropic. Rattle and AnTT are research previews. Check the [upstream limitations](https://github.com/anthropics/rattle#security-considerations) before relying on a proof.
