@@ -2,6 +2,8 @@
 
 Choose the change closest to a problem you have actually seen.
 
+The [public roadmap](https://github.com/rattle-stack/core/issues/9) shows what people are building. Read the [community guidelines](CODE_OF_CONDUCT.md) and check the issue for an existing patch before you start.
+
 - **A library is missing.** Tell us what a caller needs to do and which input is hard to get right. [Suggest a library](https://github.com/rattle-stack/core/issues/new/choose).
 - **A command was confusing.** Paste the command, the shortest useful output and what you expected. [Improve the tools](https://github.com/rattle-stack/tools/issues/new/choose).
 - **An answer passed when it should fail.** Give a small public counterexample with a clear expected result. [Improve a benchmark](https://github.com/rattle-stack/rattlebench/issues/new/choose).
