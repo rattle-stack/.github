@@ -8,7 +8,7 @@ RattleStack is an independent open-source community building libraries and devel
 
 Use a Python 3.11+ virtual environment. You can try the commands on a Mac, Windows or Linux without installing the compiler.
 
-Prefer a ready-made project? [Download the offline starter kit](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.5.0/RattleStack-Starter-0.5.0.zip) · [Check its SHA-256](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.5.0/RattleStack-Starter-0.5.0.zip.sha256)
+Prefer a ready-made project? [Download the offline starter kit](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.6.0/RattleStack-Starter-0.6.0.zip) · [Check its SHA-256](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.6.0/RattleStack-Starter-0.6.0.zip.sha256)
 
 ```sh
 python3 -m pip install "rattle-init==0.6.0"
