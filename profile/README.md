@@ -1,6 +1,6 @@
 <a href="https://rattle-stack.github.io/registry/"><img width="100%" src="https://raw.githubusercontent.com/rattle-stack/.github/main/profile/banner.png" alt="RattleStack · Packages, tools and benchmarks for Rattle"></a>
 
-[**Browse packages**](https://rattle-stack.github.io/registry/) · [Publish a library](https://github.com/rattle-stack/registry/blob/main/CONTRIBUTING.md) · [Kaggle leaderboard](https://www.kaggle.com/benchmarks/devpratapsingh05/rattlebench-upgrade-review) · [Get involved](https://github.com/rattle-stack/.github/blob/main/SUPPORT.md)
+[**Browse packages**](https://rattle-stack.github.io/registry/) · [Guides](https://rattle-stack.github.io/guides/) · [Publish a library](https://github.com/rattle-stack/registry/blob/main/CONTRIBUTING.md) · [Kaggle leaderboard](https://www.kaggle.com/benchmarks/devpratapsingh05/rattlebench-upgrade-review) · [Get involved](https://github.com/rattle-stack/.github/blob/main/SUPPORT.md)
 
 RattleStack is an independent open-source community building libraries and developer tools for [Rattle](https://github.com/anthropics/rattle). We want a developer to be able to find a library, understand what it promises, and check it in their own project.
 
@@ -11,7 +11,7 @@ Use a Python 3.11+ virtual environment. You can try the commands on a Mac, Windo
 Prefer a ready-made project? [Download the offline starter kit](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.5.0/RattleStack-Starter-0.5.0.zip) · [Check its SHA-256](https://github.com/rattle-stack/tools/releases/download/rattle-init-v0.5.0/RattleStack-Starter-0.5.0.zip.sha256)
 
 ```sh
-python3 -m pip install "rattle-init==0.5.0"
+python3 -m pip install "rattle-init==0.6.0"
 rattle-stack demo
 rattle-stack new packets --with core-binary@0.3.0
 cd packets
@@ -20,6 +20,10 @@ rattle-stack check --dry-run
 ```
 
 The demo replays four recorded moves from a game that pays a reward twice. No game code, compiler or model runs. Then open `src/lib.rt`. If fewer than two bytes arrive, the reader leaves the cursor in place so the next read can retry. The preview prints the build command. Run the [full verification](https://github.com/rattle-stack/tools/blob/main/init/CHECK.md) on a trusted Linux host with the Rattle toolchain.
+
+### Working with a coding agent
+
+Rattle's own agent skill shows only the standard library as a dependency, so agents tend to write and prove every helper themselves. Projects made with `rattle-stack new` carry an `AGENTS.md` that tells the agent to look for a published library first. In Claude Code, `/plugin install rattlestack --marketplace rattle-stack/tools` adds a skill and a read-only MCP server. Any agent can read the whole directory at [llms.txt](https://rattle-stack.github.io/registry/llms.txt). See [the agents guide](https://rattle-stack.github.io/guides/rattle-libraries-for-coding-agents/).
 
 ### Find your way around
 
