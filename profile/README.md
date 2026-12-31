@@ -13,13 +13,19 @@ Prefer a ready-made project? [Download the offline starter kit](https://github.c
 ```sh
 python3 -m pip install "rattle-init==0.8.0"
 rattle-stack demo
-rattle-stack new packets --with core-binary@0.6.0
+rattle-stack new packets --with core-binary@0.7.0
 cd packets
 rattle-stack why bytes
 rattle-stack check --dry-run
 ```
 
 The demo replays four recorded moves from a game that pays a reward twice. No game code, compiler or model runs. Then open `src/lib.rt`. If fewer than two bytes arrive, the reader leaves the cursor in place so the next read can retry. The preview prints the build command. Run the [full verification](https://github.com/rattle-stack/tools/blob/main/init/CHECK.md) on a trusted Linux host with the Rattle toolchain.
+
+### Check a signed download
+
+[minisign_verify](https://github.com/rattle-stack/core/tree/main/examples/minisign) checks a download, such as a Zig release, against its minisign signature. The proof is about the whole program: it exits with 0 only if the signature is right for the bytes that it read. It is one file for x86-64 Linux, and it has not been audited.
+
+We also [attacked our own contracts](https://rattle-stack.github.io/guides/can-a-proved-program-still-be-wrong/) with 171 wrong programs, and list the 13 that got through.
 
 ### Working with a coding agent
 
