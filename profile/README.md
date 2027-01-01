@@ -25,7 +25,7 @@ The demo replays four recorded moves from a game that pays a reward twice. No ga
 
 [minisign_verify](https://github.com/rattle-stack/core/tree/main/examples/minisign) checks a download, such as a Zig release, against its minisign signature. The proof is about the whole program: it exits with 0 only if the signature is right for the bytes that it read. It is one file for x86-64 Linux, and it has not been audited.
 
-We also [attacked our own contracts](https://rattle-stack.github.io/guides/can-a-proved-program-still-be-wrong/) with 577 wrong programs, and list the 103 that got through.
+We also [attacked our own contracts](https://rattle-stack.github.io/guides/can-a-proved-program-still-be-wrong/) with 767 wrong programs, and list the 145 that got through.
 
 ### Working with a coding agent
 
