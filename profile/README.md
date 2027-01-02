@@ -45,7 +45,7 @@ Rattle's own agent skill shows only the standard library as a dependency, so age
 
 Show us your project in [GitHub Discussions](https://github.com/rattle-stack/registry/discussions). A small example that surprises you is a great contribution. Tell us what you expected, the version you used and what actually happened.
 
-See the [RattleStack roadmap](https://github.com/rattle-stack/core/issues/9) for the current priorities. For a first patch, try [decoding two hex digits](https://github.com/rattle-stack/core/issues/8) or [writing a decimal overflow exercise](https://github.com/rattle-stack/rattlebench/issues/6). You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
+See the [RattleStack roadmap](https://github.com/rattle-stack/core/issues/9) for the current priorities. For a first patch, try [clipping one rectangle to another](https://github.com/rattle-stack/core/issues/55) or [writing a decimal overflow exercise](https://github.com/rattle-stack/rattlebench/issues/6). You can also [help with an open issue](https://github.com/issues?q=org%3Arattle-stack%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) or review another author's submission.
 
 ### Contributions in practice
 
